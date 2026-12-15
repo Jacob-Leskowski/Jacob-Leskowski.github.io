@@ -1,8 +1,13 @@
+import pyperclip as ppc
 import json
 
 
+def strDic(dic: dict) -> str:
+    return json.dumps(dic, sort_keys=True, indent=4, separators=(",", ": "))
+
+
 def printDic(dic: dict) -> None:
-    print(json.dumps(dic, sort_keys=True, indent=4, separators=(",", ": ")))
+    print(strDic(dic))
 
 
 html: str = "".join(
@@ -433,7 +438,8 @@ def getCards(
     html: str, css: str
 ) -> list[dict[str, str | list[dict[str, str | bool | dict[str, str]]]]]:
     cards: list[dict[str, str | list[dict[str, str | bool | dict[str, str]]]]] = []
-    colors: dict[str, dict[str, str]] = getColors(cssColors)
+    colors: dict[str, dict[str, str]] = getColors(css)
+    print(colors)
     for casing in html.split('largeCase">')[1:]:
         sectionName: str = casing.split('unselectable">')[1].split("</h2")[0]
         cards.append({"title": sectionName, "cards": []})
@@ -451,12 +457,20 @@ def getCards(
             )
             cards[-1]["cards"][-1]["description"] = aside.split("<p>")[1].split("<")[0]
 
-            tempID: str = aside.split("svg")[1].split('" xmlns')[0].split('"')[1]
+            tempID: str = (
+                aside.split("svg")[1]
+                .split('" xmlns')[0]
+                .split('"')[1]
+                .removesuffix("SVG")
+            )
             cards[-1]["cards"][-1]["tempID"] = tempID
-            cards[-1]["cards"][-1]["logo"]
+            cards[-1]["cards"][-1]["logo"] = (
+                "<svg"
+                + aside.split("<svg")[0].split("</svg>")[0].replace(tempID, "REPLACEID")
+                + "</svg>"
+            )
 
-            # use svg's id in order to match color.
-            # then change svg's id to REPLACEID
+            cards[-1]["cards"][-1]["color"] = colors.get(tempID.lower(), {})
 
     return cards
 
@@ -466,6 +480,7 @@ def main() -> None:
         getCards(html, cssColors)
     )
     printDic(cards)
+    ppc.copy(strDic(cards))
 
 
 if __name__ == "__main__":

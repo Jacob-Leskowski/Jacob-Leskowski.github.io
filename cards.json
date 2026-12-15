@@ -1,25 +1,295 @@
 [
     {
-        "title": "Projects",
         "cards": [
             {
-                "name": "Macro-Maker",
-                "description": "A tool for creating and managing macros in various applications.",
-                "link": "",
                 "asd": true,
-                "logo": "<svg id=\"macroMakerSVG\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" height=\"24px\" width=\"24px\" fill=\"#321D71\"> <path d=\"M16.2,21.9q-1.6-0.25-2.74-1.4t-1.39-2.75h1.47q0.22,1 0.94,1.71q0.71,0.71 1.71,0.94v1.5Zm1.5,0.03V20.4q1.2-0.27 1.98-1.2T20.45,17t-0.78-2.2q-0.77-0.92-1.98-1.2V12.08q1.8,0.28 3.03,1.66q1.23,1.39 1.23,3.26t-1.23,3.26T17.7,21.93Zm-5.62-5.68q0.25-1.6 1.39-2.75t2.74-1.4v1.5q-1,0.22-1.71,0.94t-0.94,1.71H12.08ZM15.95,19V15l3.1,2l-3.1,2ZM12,12ZM9.25,22l-0.4-3.2q-0.32-0.13-0.61-0.3T7.68,18.13L4.7,19.38L1.95,14.63l2.58-1.95Q4.5,12.5 4.5,12.34q0-0.16 0-0.34t0-0.34t0.03-0.34L1.95,9.38L4.7,4.63L7.68,5.88Q7.95,5.68 8.25,5.5t0.6-0.3L9.25,2h5.5l0.4,3.2q0.33,0.13 0.61,0.3t0.56,0.38L19.3,4.63l2.75,4.75l-1.85,1.4q-0.55-0.27-1.13-0.46t-1.22-0.26l1.57-1.2l-0.98-1.7L15.98,8.2q-0.55-0.57-1.21-0.96T13.33,6.65L13,4H11.03L10.68,6.65Q9.9,6.85 9.24,7.24T8.03,8.17L5.55,7.15L4.58,8.85l2.15,1.6Q6.6,10.83 6.55,11.2T6.5,12q0,0.4 0.05,0.77t0.17,0.75L4.58,15.15l0.98,1.7L8.03,15.8q0.43,0.43 0.91,0.76Q9.43,16.9 10,17.13q0.03,1.43 0.59,2.68T12.1,22H9.25Zm1.03-6.98q0.15-0.5 0.36-0.96t0.49-0.89q-0.27-0.2-0.42-0.51T10.55,12q0-0.63 0.44-1.06t1.06-0.44q0.35,0 0.68,0.16t0.52,0.44q0.43-0.28 0.88-0.49t0.95-0.34q-0.45-0.8-1.25-1.29T12.05,8.5q-1.47,0-2.49,1.02T8.55,12q0,0.95 0.46,1.76t1.26,1.26Z\" /></svg>",
-                "dark": "#2B2B2B",
-                "light": "#1664AF"
+                "color": {
+                    "Dark": " #2B2B2B",
+                    "Light": " #1664AF"
+                },
+                "description": "A tool for creating and managing macros in various applications.",
+                "id": "macroMaker",
+                "link": "https://google.com",
+                "logo": "<svghttps://google.com\" target=\"_blank\"><aside class=\"infoCard asdCard\"><!-- <img src=\"./assets/img/macro-maker_icon.png\" alt=\"Macro-Maker\"> --></svg>",
+                "name": "Macro-Maker",
+                "tempID": "macroMaker"
             },
             {
-                "name": "Go Games Jack",
+                "asd": false,
+                "color": {
+                    "Dark": " #5865F2",
+                    "Light": " #E0E3FF"
+                },
                 "description": "A tool for creating and managing macros in various applications.",
+                "id": "goGamesJack",
                 "link": "https://jacob-leskowski.github.io/gogamesjack/",
-                "asd": true,
-                "logo": "<svg id=\"macroMakerSVG\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" height=\"24px\" width=\"24px\" fill=\"#321D71\"> <path d=\"M16.2,21.9q-1.6-0.25-2.74-1.4t-1.39-2.75h1.47q0.22,1 0.94,1.71q0.71,0.71 1.71,0.94v1.5Zm1.5,0.03V20.4q1.2-0.27 1.98-1.2T20.45,17t-0.78-2.2q-0.77-0.92-1.98-1.2V12.08q1.8,0.28 3.03,1.66q1.23,1.39 1.23,3.26t-1.23,3.26T17.7,21.93Zm-5.62-5.68q0.25-1.6 1.39-2.75t2.74-1.4v1.5q-1,0.22-1.71,0.94t-0.94,1.71H12.08ZM15.95,19V15l3.1,2l-3.1,2ZM12,12ZM9.25,22l-0.4-3.2q-0.32-0.13-0.61-0.3T7.68,18.13L4.7,19.38L1.95,14.63l2.58-1.95Q4.5,12.5 4.5,12.34q0-0.16 0-0.34t0-0.34t0.03-0.34L1.95,9.38L4.7,4.63L7.68,5.88Q7.95,5.68 8.25,5.5t0.6-0.3L9.25,2h5.5l0.4,3.2q0.33,0.13 0.61,0.3t0.56,0.38L19.3,4.63l2.75,4.75l-1.85,1.4q-0.55-0.27-1.13-0.46t-1.22-0.26l1.57-1.2l-0.98-1.7L15.98,8.2q-0.55-0.57-1.21-0.96T13.33,6.65L13,4H11.03L10.68,6.65Q9.9,6.85 9.24,7.24T8.03,8.17L5.55,7.15L4.58,8.85l2.15,1.6Q6.6,10.83 6.55,11.2T6.5,12q0,0.4 0.05,0.77t0.17,0.75L4.58,15.15l0.98,1.7L8.03,15.8q0.43,0.43 0.91,0.76Q9.43,16.9 10,17.13q0.03,1.43 0.59,2.68T12.1,22H9.25Zm1.03-6.98q0.15-0.5 0.36-0.96t0.49-0.89q-0.27-0.2-0.42-0.51T10.55,12q0-0.63 0.44-1.06t1.06-0.44q0.35,0 0.68,0.16t0.52,0.44q0.43-0.28 0.88-0.49t0.95-0.34q-0.45-0.8-1.25-1.29T12.05,8.5q-1.47,0-2.49,1.02T8.55,12q0,0.95 0.46,1.76t1.26,1.26Z\" /></svg>",
-                "dark": "#2B2B2B",
-                "light": "#1664AF"
+                "logo": "<svghttps://jacob-leskowski.github.io/REPLACEID/\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/REPLACEID.jpg\" alt=\"Go Games Jack\"> --></svg>",
+                "name": "Go Games Jack",
+                "tempID": "gogamesjack"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #C940A2",
+                    "Light": " #FC77B8"
+                },
+                "description": "A tool for creating and managing macros in various applications.",
+                "id": "procrastinator",
+                "link": "https://jacob-leskowski.github.io/Procrastinator/",
+                "logo": "<svghttps://jacob-leskowski.github.io/Procrastinator/\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/gogamesjack.jpg\" alt=\"Go Games Jack\"> --></svg>",
+                "name": "Procrastinator",
+                "tempID": "procrastinator"
             }
-        ]
+        ],
+        "title": "Projects"
+    },
+    {
+        "cards": [
+            {
+                "asd": true,
+                "color": {
+                    "Dark": " #4886B9",
+                    "Light": " #FFDA4D"
+                },
+                "description": "4+ Years",
+                "id": "python",
+                "link": "https://www.python.org",
+                "logo": "<svghttps://www.REPLACEID.org\" target=\"_blank\"><aside class=\"infoCard asdCard\"><!-- <img src=\"./assets/img/REPLACEIDLogo.webp\" alt=\"Python\"> --></svg>",
+                "name": "Python",
+                "tempID": "python"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #f24c10",
+                    "Light": " #FFFFFF"
+                },
+                "description": "3+ Years",
+                "id": "java",
+                "link": "https://www.java.com",
+                "logo": "<svghttps://www.REPLACEID.com\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/REPLACEIDLogo.webp\" alt=\"Java\"> --></svg>",
+                "name": "Java",
+                "tempID": "java"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #2B2B2B",
+                    "Light": " #1664AF"
+                },
+                "description": "Since Release",
+                "id": "macroMaker",
+                "link": "https://google.com",
+                "logo": "<svghttps://google.com\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/macro-maker_icon.png\" alt=\"Macro-Maker\"> --></svg>",
+                "name": "Macro-Maker",
+                "tempID": "macroMaker"
+            }
+        ],
+        "title": "Languages"
+    },
+    {
+        "cards": [
+            {
+                "asd": true,
+                "color": {
+                    "Dark": " #00264D",
+                    "Light": " #99BCE4"
+                },
+                "description": "Graduation: 2027 | GPA: 4.03",
+                "id": "loyNorrixHighSchool(Senior)",
+                "link": "https://loynorrix.kalamazoopublicschools.com",
+                "logo": "<svghttps://loyREPLACEID.kalamazoopublicschools.com\" target=\"_blank\"><aside class=\"infoCard asdCard\"><!-- <img src=\"./assets/img/loyNorixLogo.png\" alt=\"Loy Norrix High School\"> --></svg>",
+                "name": "Loy Norrix High School (Senior)",
+                "tempID": "norrix"
+            },
+            {
+                "asd": true,
+                "color": {
+                    "Dark": " #1E293B",
+                    "Light": " #38BDF8"
+                },
+                "description": "Exam Score: 4",
+                "id": "advancedPlacementComputerScienceA",
+                "link": "https://apcentral.collegeboard.org/courses/ap-computer-science-a",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-computer-science-a\" target=\"_blank\"><aside class=\"infoCard asdCard\"><!-- <img src=\"./assets/img/APCSA.png\" alt=\"APCSA\"> --></svg>",
+                "name": "Advanced Placement - Computer Science A",
+                "tempID": "csa"
+            },
+            {
+                "asd": true,
+                "color": {
+                    "Dark": " #312E81",
+                    "Light": " #A5F3FC"
+                },
+                "description": "Current Grade: A-",
+                "id": "advancedPlacementComputerSciencePrinciples",
+                "link": "https://apcentral.collegeboard.org/courses/ap-computer-science-principles",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-computer-science-principles\" target=\"_blank\"><aside class=\"infoCard asdCard\"><!-- <img src=\"./assets/img/APCSP.png\" alt=\"APCSP\"> --></svg>",
+                "name": "Advanced Placement - Computer Science Principles",
+                "tempID": "csp"
+            },
+            {
+                "asd": true,
+                "color": {
+                    "Dark": " #b9da01",
+                    "Light": " #02BBB5"
+                },
+                "description": "Current Grade: They Grade Stuff Weirdly, IDK",
+                "id": "kresa'SCareerTechnicalEducationComputerProgramming",
+                "link": "https://www.kresa.org/career-connect/programs-courses/cte?tag_id=155",
+                "logo": "<svghttps://www.kresa.org/career-connect/programs-courses/REPLACEID?tag_id=155\" target=\"_blank\"><aside class=\"infoCard asdCard\"><!-- <img src=\"./assets/img/REPLACEID.png\" alt=\"CTE\"> --></svg>",
+                "name": "KRESA's Career Technical Education - Computer Programming",
+                "tempID": "cte"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #0F172A",
+                    "Light": " #FACC15"
+                },
+                "description": "Exam Score: 4",
+                "id": "advancedPlacementPhysics1",
+                "link": "https://apcentral.collegeboard.org/courses/ap-physics-1",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-REPLACEIDsics-1\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/APPHY.png\" alt=\"APPHY\"> --></svg>",
+                "name": "Advanced Placement - Physics 1",
+                "tempID": "phy"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #1D4ED8",
+                    "Light": " #DBEAFE"
+                },
+                "description": "Current Grade: A+",
+                "id": "advancedPlacementCalculusAb",
+                "link": "https://apcentral.collegeboard.org/courses/ap-calculus-ab",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-REPLACEIDulus-ab\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/APCALC.png\" alt=\"APCALC\"> --></svg>",
+                "name": "Advanced Placement - Calculus AB",
+                "tempID": "calc"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #4C1D95",
+                    "Light": " #ded8fc"
+                },
+                "description": "Exam Score: 5",
+                "id": "advancedPlacementPrecalculus",
+                "link": "https://apcentral.collegeboard.org/courses/ap-precalculus",
+                "logo": "<svghttps://aREPLACEIDentral.collegeboard.org/courses/ap-precalculus\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/APPC.png\" alt=\"APPC\"> --></svg>",
+                "name": "Advanced Placement - Precalculus",
+                "tempID": "pc"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #1E3A8A",
+                    "Light": " #FCA5A5"
+                },
+                "description": "Exam Score: 3",
+                "id": "advancedPlacementUnitedStatesGovernmentAndPolitics",
+                "link": "https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-united-states-REPLACEIDernment-and-politics\"target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/APGOV.png\" alt=\"APGOV\"> --></svg>",
+                "name": "Advanced Placement - United States Government and Politics ",
+                "tempID": "gov"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #7C2D12",
+                    "Light": " #FEF3C7"
+                },
+                "description": "Exam Score: 3",
+                "id": "advancedPlacementUnitedStatesHistory",
+                "link": "https://apcentral.collegeboard.org/courses/ap-united-states-history",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-united-states-history\" target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/APUSH.png\" alt=\"APUSH\"> --></svg>",
+                "name": "Advanced Placement - United States History",
+                "tempID": "ush"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #111827",
+                    "Light": " #FDE68A"
+                },
+                "description": "Current Grade: A-",
+                "id": "advancedPlacementEnglishLanguageAndComposition",
+                "link": "https://apcentral.collegeboard.org/courses/ap-english-language-and-composition",
+                "logo": "<svghttps://apcentral.collegeboard.org/courses/ap-english-REPLACEIDuage-and-composition\"target=\"_blank\"><aside class=\"infoCard\"><!-- <img src=\"./assets/img/APLANG.png\" alt=\"APLANG\"> --></svg>",
+                "name": "Advanced Placement - English Language and Composition ",
+                "tempID": "lang"
+            }
+        ],
+        "title": "Education"
+    },
+    {
+        "cards": [
+            {
+                "asd": true,
+                "color": {
+                    "Dark": " #FDE68A",
+                    "Light": " #50C878"
+                },
+                "description": "2025 MIFA State - Saginaw Valley State University ",
+                "id": "stateChampionDuoCommentary",
+                "link": "https://www.themifa.org",
+                "logo": "<svghttps://www.themifa.org\" target=\"_blank\"><aside class=\"infoCard asdCard\"></svg>",
+                "name": "State Champion - Duo Commentary",
+                "tempID": "state"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #FED7AA",
+                    "Light": " #F67280"
+                },
+                "description": "2024 MIFA State - Kellogg Community College ",
+                "id": "3RdDuoInterpretation9/10",
+                "link": "https://docs.google.com/spreadsheets/d/18g1NkPQkQB6PqhEOPWeGO4gqeU-8_AI-hYuqgG11hs0/edit?gid=1460677817#gid=1460677817",
+                "logo": "<svghttps://docs.google.com/spreadsheets/d/18g1NkPQkQB6PqhEOPWeGO4gqeU-8_AI-hYuqgG11hs0/edit?gid=1460677817#gid=1460677817\"target=\"_blank\"><aside class=\"infoCard\"></svg>",
+                "name": "3rd - Duo Interpretation 9/10",
+                "tempID": "interp"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #67E8F9",
+                    "Light": " #2554C7"
+                },
+                "description": "2026 MIFA State - Eastern Michigan University ",
+                "id": "4ThDuoCommentary",
+                "link": "https://docs.google.com/presentation/d/12oZPLfXVlF02C2oO8wafXqfZOU_5VnlAeBoWwfpQm04/edit?slide=id.g3e64bf92faf_3_11#slide=id.g3e64bf92faf_3_11",
+                "logo": "<svghttps://docs.google.REPLACEID/presentation/d/12oZPLfXVlF02C2oO8wafXqfZOU_5VnlAeBoWwfpQm04/edit?slide=id.g3e64bf92faf_3_11#slide=id.g3e64bf92faf_3_11\"target=\"_blank\"><aside class=\"infoCard\"></svg>",
+                "name": "4th - Duo Commentary",
+                "tempID": "com"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #4C0519",
+                    "Light": " #967BB6"
+                },
+                "description": "Preformed in over 25 productions across the city.",
+                "id": "25+Productions",
+                "link": "https://kazoocivic.com",
+                "logo": "<svghttps://kazoocivic.com\" target=\"_blank\"><aside class=\"infoCard\"></svg>",
+                "name": "25+ Productions",
+                "tempID": "preform"
+            },
+            {
+                "asd": false,
+                "color": {
+                    "Dark": " #14532D",
+                    "Light": " #E8A317"
+                },
+                "description": "Founder & Team Captain of Loy Norrix's First Debate Team ",
+                "id": "foundedDebateNorrix'STeam",
+                "link": "https://www.themifa.org/debate.html",
+                "logo": "<svghttps://www.themifa.org/REPLACEID.html\" target=\"_blank\"><aside class=\"infoCard\"></svg>",
+                "name": "Founded Debate Norrix's Team",
+                "tempID": "debate"
+            }
+        ],
+        "title": "Accomplishments"
     }
 ]
