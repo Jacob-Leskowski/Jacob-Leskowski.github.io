@@ -1,4 +1,10 @@
+from pathlib import Path
+import pyperclip as ppc
+from html import escape
 import json
+import re
+
+from sympy import false
 
 with open("cards.json", "r") as f:
     cards = json.load(f)
@@ -14,8 +20,13 @@ for section in cards:
 with open("script.js", "r") as f:
     javascript: str = f.read()
 
+subTitles: list[str] = [
+    escape(section["title"][:1].lower() + section["title"][1:]) for section in cards
+]
+subTitles.append("about")
+
 javascript: str = javascript.replace(
-    javascript.split("var titles = ")[1].split(";")[0], str(sectionTitles)
+    javascript.split("var titles = ")[1].split(";")[0], str(subTitles)
 )
 
 with open("script.js", "w") as f:
@@ -39,62 +50,96 @@ for section in cards:
 
     template: str = """
 #REPLACEIDSVG {
-    fill: var(DARK);
-    background-color: var(LIGHT);
+    fill: DARK;
+    background-color: LIGHT;
 }
 
 .infoCard:hover #REPLACEID {
-    fill: var(LIGHT);
-    background-color: var(DARK);
+    fill: LIGHT;
+    background-color: DARK;
 }
     """
 
     for card in section["cards"]:
         newHovers += (
-            template.replace("#REPLACEID", card["id"])
-            .replace("LIGHT", card["color"]["light"])
-            .replace("DARK", card["color"]["dark"])
+            template.replace("REPLACEID", card["id"])
+            .replace("LIGHT", card["color"]["Light"])
+            .replace("DARK", card["color"]["Dark"])
         )
 
     newHovers += "/* #endregion */"
 
 with open("style.css", "w") as f:
-    f.write(css.replace(oldHovers, "replace later"))
+    f.write(css.replace(oldHovers, newHovers))
+
+# region HTML
+
+template = Path("index.html")
+html = template.read_text(encoding="utf-8")
+wrapper = '<main class="overallCardCase">'
+start = html.index(wrapper)
+footer = html.index('<a href="#aboutCase">', start)
+end = html.rindex("</main>", start, footer) + len("</main>")
+
+# Older cardMaker exports contain the markup before the SVG instead of its paths.
+icons = {
+    match[1]: match[0]
+    for match in re.finditer(
+        r'<svg\b[^>]*\bid="([^"]+)"[^>]*>.*?</svg>', html[start:end], re.S
+    )
+}
+
+
+def card_logo(card):
+    logo = card.get("logo", "").strip()
+    svg_id = card["id"] + "SVG"
+    if not logo.startswith("<svg") or "<aside" in logo or not logo.endswith("</svg>"):
+        logo = icons.get(card.get("tempID", "") + "SVG") or icons.get(svg_id)
+        if not logo:
+            raise ValueError(f"Missing SVG for {card['name']}")
+    return re.sub(r'<svg\b(?:\s+id="[^"]*")?', f'<svg id="{svg_id}"', logo, count=1)
+
+
+lines = []
+for i in range(0, len(cards), 2):
+    lines.append(wrapper)
+    for section in cards[i : i + 2]:
+        title = section["title"]
+        key = escape(title[:1].lower() + title[1:])
+        lines.extend(
+            [
+                f'    <section id="{key}Case" class="largeCase">',
+                f'        <h2 id="{key}Button" class="unselectable">{escape(title)}</h2>',
+                f'        <section id="{key}Section">',
+            ]
+        )
+        for card in section["cards"]:
+            classes = "infoCard asdCard" if card.get("asd", False) else "infoCard"
+            lines.extend(
+                [
+                    f'            <a href="{escape(card["link"])}" target="_blank">',
+                    f'                <aside class="{classes}">',
+                    f"                    {card_logo(card)}",
+                    '                    <div class="infoCardContent">',
+                    f"                        <h3>{escape(card['name'])}</h3>",
+                    f"                        <p>{escape(card['description'])}</p>",
+                    "                    </div>",
+                    "                </aside>",
+                    "            </a>",
+                ]
+            )
+        lines.extend(
+            [
+                "        </section>",
+                f'        <div id="{key}Bar" class="hiddenBar"></div>',
+                '        <div class="doubleSpacing"></div>',
+                "    </section>",
+            ]
+        )
+    lines.append("</main>")
+
+html = html[:start] + "\n        ".join(lines) + html[end:]
+print(html)
+ppc.copy(html)
 
 # endregion
-
-with open("index.html", "r") as f:
-    html: str = f.read()
-
-startCardIndex: int = html.find('<main class="overallCardCase">') + len(
-    '<main class="overallCardCase">'
-)
-endCardIndex: int = html.find('<a href="#aboutCase">', startCardIndex) - 1
-oldCards: str = html[startCardIndex:endCardIndex]
-
-newCards: str = ""
-overall: bool = True
-for section in cards:
-    # overall startng
-    if overall:
-        newCards += '<main class="overallCardCase">'
-
-    # section starting
-    newCards += f'<section id="{section["title"]}Case" class="largeCase"><h2 id="{section["title"]}Button" class="unselectable">{section["title"]}</h2><section id="{section["title"]}Section">'
-
-    # Cards
-    for card in section["cards"]:
-        newCards += f'<a href="{card["link"]}" target="_blank"><aside class="infoCard {"asdCard" if card["asd"] else ""}">{card["logo"]}<div class="infoCardContent"><h3>{card["name"]}</h3><p>{card["description"]}</p></div></aside></a>'
-
-    # section ending
-    newCards += f'</section><div id="{section["title"]}Bar" class="hiddenBar"></div><div class="doubleSpacing"></div></section>'
-
-    # overall ending
-    if not overall:
-        newCards += "</main>"
-    overall = not overall
-
-html = html.replace(oldCards, newCards)
-
-with open("index.html", "w") as f:
-    f.write(html)

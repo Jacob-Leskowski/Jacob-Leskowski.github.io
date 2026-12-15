@@ -1,7 +1,7 @@
 // debug value
 var working = 0;
 
-var titles = ["about", "projects", "languages", "education", "accomplishments"];
+var titles = ['projects', 'languages', 'education', 'accomplishments', 'about'];
 
 class Card {
     constructor(name, description, link, asd, logo, dark, light) {

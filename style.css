@@ -387,225 +387,402 @@ body {
     transition: fill var(--transitionTime) var(--transitionType), background-color var(--transitionTime) var(--transitionType);
 }
 
-/* #endregion */
-
-/* #region Projects SVG */
-
+/* /* #region Projects SVG Hovers */
 #macroMakerSVG {
-    fill: var(--macroMakerDark);
-    background-color: var(--macroMakerLight);
+    fill: #2B2B2B;
+    background-color: #1664AF;
 }
 
-.infoCard:hover #macroMakerSVG {
-    fill: var(--macroMakerLight);
-    background-color: var(--macroMakerDark);
+.infoCard:hover #macroMaker {
+    fill: #1664AF;
+    background-color: #2B2B2B;
 }
 
-#gogamesjackSVG {
-    fill: var(--gogamesjackDark);
-    background-color: var(--gogamesjackLight);
+#goGamesJackSVG {
+    fill: #5865F2;
+    background-color: #E0E3FF;
 }
 
-.infoCard:hover #gogamesjackSVG {
-    fill: var(--gogamesjackLight);
-    background-color: var(--gogamesjackDark);
+.infoCard:hover #goGamesJack {
+    fill: #E0E3FF;
+    background-color: #5865F2;
 }
 
 #procrastinatorSVG {
-    fill: var(--procrastinatorDark);
-    background-color: var(--procrastinatorLight);
+    fill: #C940A2;
+    background-color: #FC77B8;
 }
 
-.infoCard:hover #procrastinatorSVG {
-    fill: var(--procrastinatorLight);
-    background-color: var(--procrastinatorDark);
+.infoCard:hover #procrastinator {
+    fill: #FC77B8;
+    background-color: #C940A2;
 }
 
-/* #endregion */
+/* /* #region Projects SVG Hovers */
+#macroMakerSVG {
+    fill: #2B2B2B;
+    background-color: #1664AF;
+}
 
-/* #region Languages SVG */
+.infoCard:hover #macroMaker {
+    fill: #1664AF;
+    background-color: #2B2B2B;
+}
 
+#goGamesJackSVG {
+    fill: #5865F2;
+    background-color: #E0E3FF;
+}
+
+.infoCard:hover #goGamesJack {
+    fill: #E0E3FF;
+    background-color: #5865F2;
+}
+
+#procrastinatorSVG {
+    fill: #C940A2;
+    background-color: #FC77B8;
+}
+
+.infoCard:hover #procrastinator {
+    fill: #FC77B8;
+    background-color: #C940A2;
+}
+
+/* /* #region Projects SVG Hovers */
+#macroMakerSVG {
+    fill: #2B2B2B;
+    background-color: #1664AF;
+}
+
+.infoCard:hover #macroMaker {
+    fill: #1664AF;
+    background-color: #2B2B2B;
+}
+
+#goGamesJackSVG {
+    fill: #5865F2;
+    background-color: #E0E3FF;
+}
+
+.infoCard:hover #goGamesJack {
+    fill: #E0E3FF;
+    background-color: #5865F2;
+}
+
+#procrastinatorSVG {
+    fill: #C940A2;
+    background-color: #FC77B8;
+}
+
+.infoCard:hover #procrastinator {
+    fill: #FC77B8;
+    background-color: #C940A2;
+}
+
+/* /* #region Projects SVG Hovers */
+#macroMakerSVG {
+    fill: #2B2B2B;
+    background-color: #1664AF;
+}
+
+.infoCard:hover #macroMaker {
+    fill: #1664AF;
+    background-color: #2B2B2B;
+}
+
+#goGamesJackSVG {
+    fill: #5865F2;
+    background-color: #E0E3FF;
+}
+
+.infoCard:hover #goGamesJack {
+    fill: #E0E3FF;
+    background-color: #5865F2;
+}
+
+#procrastinatorSVG {
+    fill: #C940A2;
+    background-color: #FC77B8;
+}
+
+.infoCard:hover #procrastinator {
+    fill: #FC77B8;
+    background-color: #C940A2;
+}
+
+/* /* #region Projects SVG Hovers */
+#macroMakerSVG {
+    fill: #2B2B2B;
+    background-color: #1664AF;
+}
+
+.infoCard:hover #macroMaker {
+    fill: #1664AF;
+    background-color: #2B2B2B;
+}
+
+#goGamesJackSVG {
+    fill: #5865F2;
+    background-color: #E0E3FF;
+}
+
+.infoCard:hover #goGamesJack {
+    fill: #E0E3FF;
+    background-color: #5865F2;
+}
+
+#procrastinatorSVG {
+    fill: #C940A2;
+    background-color: #FC77B8;
+}
+
+.infoCard:hover #procrastinator {
+    fill: #FC77B8;
+    background-color: #C940A2;
+}
+
+/* /* #region Projects SVG Hovers */
+#macroMakerSVG {
+    fill:  #2B2B2B;
+    background-color:  #1664AF;
+}
+
+.infoCard:hover #macroMaker {
+    fill:  #1664AF;
+    background-color:  #2B2B2B;
+}
+    
+#goGamesJackSVG {
+    fill:  #5865F2;
+    background-color:  #E0E3FF;
+}
+
+.infoCard:hover #goGamesJack {
+    fill:  #E0E3FF;
+    background-color:  #5865F2;
+}
+    
+#procrastinatorSVG {
+    fill:  #C940A2;
+    background-color:  #FC77B8;
+}
+
+.infoCard:hover #procrastinator {
+    fill:  #FC77B8;
+    background-color:  #C940A2;
+}
+    /* /* #region Projects SVG Hovers */
+#macroMakerSVG {
+    fill:  #2B2B2B;
+    background-color:  #1664AF;
+}
+
+.infoCard:hover #macroMaker {
+    fill:  #1664AF;
+    background-color:  #2B2B2B;
+}
+    
+#goGamesJackSVG {
+    fill:  #5865F2;
+    background-color:  #E0E3FF;
+}
+
+.infoCard:hover #goGamesJack {
+    fill:  #E0E3FF;
+    background-color:  #5865F2;
+}
+    
+#procrastinatorSVG {
+    fill:  #C940A2;
+    background-color:  #FC77B8;
+}
+
+.infoCard:hover #procrastinator {
+    fill:  #FC77B8;
+    background-color:  #C940A2;
+}
+    /* #endregion *//* #region Languages SVG Hovers */
 #pythonSVG {
-    fill: var(--pythonDark);
-    background-color: var(--pythonLight);
+    fill:  #4886B9;
+    background-color:  #FFDA4D;
 }
 
-.infoCard:hover #pythonSVG {
-    fill: var(--pythonLight);
-    background-color: var(--pythonDark);
+.infoCard:hover #python {
+    fill:  #FFDA4D;
+    background-color:  #4886B9;
 }
-
+    
 #javaSVG {
-    fill: var(--javaDark);
-    background-color: var(--javaLight);
+    fill:  #f24c10;
+    background-color:  #FFFFFF;
 }
 
-.infoCard:hover #javaSVG {
-    fill: var(--javaLight);
-    background-color: var(--javaDark);
+.infoCard:hover #java {
+    fill:  #FFFFFF;
+    background-color:  #f24c10;
+}
+    
+#macroMakerSVG {
+    fill:  #2B2B2B;
+    background-color:  #1664AF;
 }
 
-/* #endregion */
-
-/* #region Education SVG */
-
-#norrixSVG {
-    fill: var(--norrixDark);
-    background-color: var(--norrixLight);
+.infoCard:hover #macroMaker {
+    fill:  #1664AF;
+    background-color:  #2B2B2B;
+}
+    /* #endregion *//* #region Education SVG Hovers */
+#loyNorrixHighSchoollSeniorrSVG {
+    fill:  #00264D;
+    background-color:  #99BCE4;
 }
 
-.infoCard:hover #norrixSVG {
-    fill: var(--norrixLight);
-    background-color: var(--norrixDark);
+.infoCard:hover #loyNorrixHighSchoollSeniorr {
+    fill:  #99BCE4;
+    background-color:  #00264D;
+}
+    
+#advancedPlacementComputerScienceASVG {
+    fill:  #1E293B;
+    background-color:  #38BDF8;
 }
 
-#csaSVG {
-    fill: var(--csaDark);
-    background-color: var(--csaLight);
+.infoCard:hover #advancedPlacementComputerScienceA {
+    fill:  #38BDF8;
+    background-color:  #1E293B;
+}
+    
+#advancedPlacementComputerSciencePrinciplesSVG {
+    fill:  #312E81;
+    background-color:  #A5F3FC;
 }
 
-.infoCard:hover #csaSVG {
-    fill: var(--csaLight);
-    background-color: var(--csaDark);
+.infoCard:hover #advancedPlacementComputerSciencePrinciples {
+    fill:  #A5F3FC;
+    background-color:  #312E81;
+}
+    
+#kresaSCareerTechnicalEducationComputerProgrammingSVG {
+    fill:  #b9da01;
+    background-color:  #02BBB5;
 }
 
-#cspSVG {
-    fill: var(--cspDark);
-    background-color: var(--cspLight);
+.infoCard:hover #kresaSCareerTechnicalEducationComputerProgramming {
+    fill:  #02BBB5;
+    background-color:  #b9da01;
+}
+    
+#advancedPlacementPhysicsoneSVG {
+    fill:  #0F172A;
+    background-color:  #FACC15;
 }
 
-.infoCard:hover #cspSVG {
-    fill: var(--cspLight);
-    background-color: var(--cspDark);
+.infoCard:hover #advancedPlacementPhysicsone {
+    fill:  #FACC15;
+    background-color:  #0F172A;
+}
+    
+#advancedPlacementCalculusAbSVG {
+    fill:  #1D4ED8;
+    background-color:  #DBEAFE;
 }
 
-#cteSVG {
-    fill: var(--cteDark);
-    background-color: var(--cteLight);
+.infoCard:hover #advancedPlacementCalculusAb {
+    fill:  #DBEAFE;
+    background-color:  #1D4ED8;
+}
+    
+#advancedPlacementPrecalculusSVG {
+    fill:  #4C1D95;
+    background-color:  #ded8fc;
 }
 
-.infoCard:hover #cteSVG {
-    fill: var(--cteLight);
-    background-color: var(--cteDark);
+.infoCard:hover #advancedPlacementPrecalculus {
+    fill:  #ded8fc;
+    background-color:  #4C1D95;
+}
+    
+#advancedPlacementUnitedStatesGovernmentAndPoliticsSVG {
+    fill:  #1E3A8A;
+    background-color:  #FCA5A5;
 }
 
-#phySVG {
-    fill: var(--phyDark);
-    background-color: var(--phyLight);
+.infoCard:hover #advancedPlacementUnitedStatesGovernmentAndPolitics {
+    fill:  #FCA5A5;
+    background-color:  #1E3A8A;
+}
+    
+#advancedPlacementUnitedStatesHistorySVG {
+    fill:  #7C2D12;
+    background-color:  #FEF3C7;
 }
 
-.infoCard:hover #phySVG {
-    fill: var(--phyLight);
-    background-color: var(--phyDark);
+.infoCard:hover #advancedPlacementUnitedStatesHistory {
+    fill:  #FEF3C7;
+    background-color:  #7C2D12;
+}
+    
+#advancedPlacementEnglishLanguageAndCompositionSVG {
+    fill:  #111827;
+    background-color:  #FDE68A;
 }
 
-#calcSVG {
-    fill: var(--calcDark);
-    background-color: var(--calcLight);
+.infoCard:hover #advancedPlacementEnglishLanguageAndComposition {
+    fill:  #FDE68A;
+    background-color:  #111827;
+}
+    /* #endregion *//* #region Accomplishments SVG Hovers */
+#stateChampionDuoCommentarySVG {
+    fill:  #FDE68A;
+    background-color:  #50C878;
 }
 
-.infoCard:hover #calcSVG {
-    fill: var(--calcLight);
-    background-color: var(--calcDark);
+.infoCard:hover #stateChampionDuoCommentary {
+    fill:  #50C878;
+    background-color:  #FDE68A;
+}
+    
+#threeRdDuoInterpretationnineslashonezeroSVG {
+    fill:  #FED7AA;
+    background-color:  #F67280;
 }
 
-#pcSVG {
-    fill: var(--pcDark);
-    background-color: var(--pcLight);
+.infoCard:hover #threeRdDuoInterpretationnineslashonezero {
+    fill:  #F67280;
+    background-color:  #FED7AA;
+}
+    
+#fourThDuoCommentarySVG {
+    fill:  #67E8F9;
+    background-color:  #2554C7;
 }
 
-.infoCard:hover #pcSVG {
-    fill: var(--pcLight);
-    background-color: var(--pcDark);
+.infoCard:hover #fourThDuoCommentary {
+    fill:  #2554C7;
+    background-color:  #67E8F9;
+}
+    
+#twofiveplusProductionsSVG {
+    fill:  #4C0519;
+    background-color:  #967BB6;
 }
 
-
-#govSVG {
-    fill: var(--govDark);
-    background-color: var(--govLight);
+.infoCard:hover #twofiveplusProductions {
+    fill:  #967BB6;
+    background-color:  #4C0519;
+}
+    
+#foundedDebateNorrixSTeamSVG {
+    fill:  #14532D;
+    background-color:  #E8A317;
 }
 
-.infoCard:hover #govSVG {
-    fill: var(--govLight);
-    background-color: var(--govDark);
+.infoCard:hover #foundedDebateNorrixSTeam {
+    fill:  #E8A317;
+    background-color:  #14532D;
 }
-
-#ushSVG {
-    fill: var(--ushDark);
-    background-color: var(--ushLight);
-}
-
-.infoCard:hover #ushSVG {
-    fill: var(--ushLight);
-    background-color: var(--ushDark);
-}
-
-#langSVG {
-    fill: var(--langDark);
-    background-color: var(--langLight);
-}
-
-.infoCard:hover #langSVG {
-    fill: var(--langLight);
-    background-color: var(--langDark);
-}
-
-
-/* #endregion */
-
-/* #region Accomplishments SVG */
-
-#stateSVG {
-    fill: var(--stateDark);
-    background-color: var(--stateLight);
-}
-
-.infoCard:hover #stateSVG {
-    fill: var(--stateLight);
-    background-color: var(--stateDark);
-}
-
-#interpSVG {
-    fill: var(--interpDark);
-    background-color: var(--interpLight);
-}
-
-.infoCard:hover #interpSVG {
-    fill: var(--interpLight);
-    background-color: var(--interpDark);
-}
-
-#comSVG {
-    fill: var(--comDark);
-    background-color: var(--comLight);
-}
-
-.infoCard:hover #comSVG {
-    fill: var(--comLight);
-    background-color: var(--comDark);
-}
-
-#preformSVG {
-    fill: var(--preformDark);
-    background-color: var(--preformLight);
-}
-
-.infoCard:hover #preformSVG {
-    fill: var(--preformLight);
-    background-color: var(--preformDark);
-}
-
-#debateSVG {
-    fill: var(--debateDark);
-    background-color: var(--debateLight);
-}
-
-.infoCard:hover #debateSVG {
-    fill: var(--debateLight);
-    background-color: var(--debateDark);
-}
-
-/* #endregion */
+    /* #endregion */
 
 /* #region Footer */
 

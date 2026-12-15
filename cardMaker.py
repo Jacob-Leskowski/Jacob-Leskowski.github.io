@@ -448,8 +448,24 @@ def getCards(
             )
             cards[-1]["cards"][-1]["name"] = aside.split("<h3>")[1].split("<")[0]
             cards[-1]["cards"][-1]["id"] = (
-                cards[-1]["cards"][-1]["name"].replace("-", " ").title()
-            ).replace(" ", "")
+                (cards[-1]["cards"][-1]["name"].replace("-", " ").title())
+                .replace(" ", "")
+                .replace("'", "")
+                .replace("+", "plus")
+                .replace("(", "l")
+                .replace(")", "r")
+                .replace("0", "zero")
+                .replace("1", "one")
+                .replace("2", "two")
+                .replace("3", "three")
+                .replace("4", "four")
+                .replace("5", "five")
+                .replace("6", "six")
+                .replace("7", "seven")
+                .replace("8", "eight")
+                .replace("9", "nine")
+                .replace("/", "slash")
+            )
             cards[-1]["cards"][-1]["id"] = (
                 cards[-1]["cards"][-1]["id"][0].lower()
                 + cards[-1]["cards"][-1]["id"][1:]
