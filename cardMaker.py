@@ -1,4 +1,4 @@
-import pyperclip as ppc
+# import pyperclip as ppc
 import json
 
 
@@ -439,7 +439,6 @@ def getCards(
 ) -> list[dict[str, str | list[dict[str, str | bool | dict[str, str]]]]]:
     cards: list[dict[str, str | list[dict[str, str | bool | dict[str, str]]]]] = []
     colors: dict[str, dict[str, str]] = getColors(css)
-    print(colors)
     for casing in html.split('largeCase">')[1:]:
         sectionName: str = casing.split('unselectable">')[1].split("</h2")[0]
         cards.append({"title": sectionName, "cards": []})
@@ -466,7 +465,16 @@ def getCards(
             cards[-1]["cards"][-1]["tempID"] = tempID
             cards[-1]["cards"][-1]["logo"] = (
                 "<svg"
-                + aside.split("<svg")[0].split("</svg>")[0].replace(tempID, "REPLACEID")
+                + aside.split("<svg")[0]
+                .split("</svg>")[0]
+                .replace(
+                    cards[-1]["cards"][-1]["tempID"],
+                    ' id="' + cards[-1]["cards"][-1]["id"] + 'SVG"',
+                )
+                .replace(
+                    cards[-1]["cards"][-1]["link"],
+                    ' id="' + cards[-1]["cards"][-1]["id"] + 'SVG"',
+                )
                 + "</svg>"
             )
 
@@ -479,8 +487,10 @@ def main() -> None:
     cards: list[dict[str, str | list[dict[str, str | bool | dict[str, str]]]]] = (
         getCards(html, cssColors)
     )
-    printDic(cards)
-    ppc.copy(strDic(cards))
+    # printDic(cards)
+    # ppc.copy(strDic(cards))
+    with open("cards.json", "w") as f:
+        f.write(strDic(cards))
 
 
 if __name__ == "__main__":
