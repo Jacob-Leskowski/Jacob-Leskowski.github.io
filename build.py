@@ -1,3 +1,5 @@
+# CSS hover effects can not be added by js.
+
 from pathlib import Path
 import pyperclip as ppc
 from html import escape
@@ -23,7 +25,7 @@ with open("script.js", "r") as f:
 subTitles: list[str] = [
     escape(section["title"][:1].lower() + section["title"][1:]) for section in cards
 ]
-subTitles.append("about")
+subTitles.insert(0, "about")
 
 javascript: str = javascript.replace(
     javascript.split("var titles = ")[1].split(";")[0], str(subTitles)

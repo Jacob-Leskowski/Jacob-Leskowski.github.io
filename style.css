@@ -15,50 +15,6 @@
     --comOLD: #000072;
     --preform: #571B7E;
     --debateOld: #B87333;
-
-    --macroMakerDark: #2B2B2B;
-    --macroMakerLight: #1664AF;
-    --gogamesjackDark: #5865F2;
-    --gogamesjackLight: #E0E3FF;
-    --procrastinatorDark: #C940A2;
-    --procrastinatorLight: #FC77B8;
-
-    --pythonDark: #4886B9;
-    --pythonLight: #FFDA4D;
-    --javaDark: #f24c10;
-    --javaLight: #FFFFFF;
-
-    --norrixDark: #00264D;
-    --norrixLight: #99BCE4;
-    --csaDark: #1E293B;
-    --csaLight: #38BDF8;
-    --cspDark: #312E81;
-    --cspLight: #A5F3FC;
-    --cteDark: #b9da01;
-    --cteLight: #02BBB5;
-    --phyDark: #0F172A;
-    --phyLight: #FACC15;
-    --calcDark: #1D4ED8;
-    --calcLight: #DBEAFE;
-    --pcDark: #4C1D95;
-    --pcLight: #ded8fc;
-    --govDark: #1E3A8A;
-    --govLight: #FCA5A5;
-    --ushDark: #7C2D12;
-    --ushLight: #FEF3C7;
-    --langDark: #111827;
-    --langLight: #FDE68A;
-
-    --stateDark: #FDE68A;
-    --stateLight: #50C878;
-    --interpDark: #FED7AA;
-    --interpLight: #F67280;
-    --comDark: #67E8F9;
-    --comLight: #2554C7;
-    --preformDark: #4C0519;
-    --preformLight: #967BB6;
-    --debateDark: #14532D;
-    --debateLight: #E8A317;
 }
 
 /* #region Whole Page */
@@ -544,245 +500,253 @@ body {
 
 /* /* #region Projects SVG Hovers */
 #macroMakerSVG {
-    fill:  #2B2B2B;
-    background-color:  #1664AF;
+    fill: #2B2B2B;
+    background-color: #1664AF;
 }
 
 .infoCard:hover #macroMaker {
-    fill:  #1664AF;
-    background-color:  #2B2B2B;
+    fill: #1664AF;
+    background-color: #2B2B2B;
 }
-    
+
 #goGamesJackSVG {
-    fill:  #5865F2;
-    background-color:  #E0E3FF;
+    fill: #5865F2;
+    background-color: #E0E3FF;
 }
 
 .infoCard:hover #goGamesJack {
-    fill:  #E0E3FF;
-    background-color:  #5865F2;
+    fill: #E0E3FF;
+    background-color: #5865F2;
 }
-    
+
 #procrastinatorSVG {
-    fill:  #C940A2;
-    background-color:  #FC77B8;
+    fill: #C940A2;
+    background-color: #FC77B8;
 }
 
 .infoCard:hover #procrastinator {
-    fill:  #FC77B8;
-    background-color:  #C940A2;
+    fill: #FC77B8;
+    background-color: #C940A2;
 }
-    /* /* #region Projects SVG Hovers */
+
+/* /* #region Projects SVG Hovers */
 #macroMakerSVG {
-    fill:  #2B2B2B;
-    background-color:  #1664AF;
+    fill: #2B2B2B;
+    background-color: #1664AF;
 }
 
 .infoCard:hover #macroMaker {
-    fill:  #1664AF;
-    background-color:  #2B2B2B;
+    fill: #1664AF;
+    background-color: #2B2B2B;
 }
-    
+
 #goGamesJackSVG {
-    fill:  #5865F2;
-    background-color:  #E0E3FF;
+    fill: #5865F2;
+    background-color: #E0E3FF;
 }
 
 .infoCard:hover #goGamesJack {
-    fill:  #E0E3FF;
-    background-color:  #5865F2;
+    fill: #E0E3FF;
+    background-color: #5865F2;
 }
-    
+
 #procrastinatorSVG {
-    fill:  #C940A2;
-    background-color:  #FC77B8;
+    fill: #C940A2;
+    background-color: #FC77B8;
 }
 
 .infoCard:hover #procrastinator {
-    fill:  #FC77B8;
-    background-color:  #C940A2;
+    fill: #FC77B8;
+    background-color: #C940A2;
 }
-    /* #endregion *//* #region Languages SVG Hovers */
+
+/* #endregion */
+/* #region Languages SVG Hovers */
 #pythonSVG {
-    fill:  #4886B9;
-    background-color:  #FFDA4D;
+    fill: #4886B9;
+    background-color: #FFDA4D;
 }
 
 .infoCard:hover #python {
-    fill:  #FFDA4D;
-    background-color:  #4886B9;
+    fill: #FFDA4D;
+    background-color: #4886B9;
 }
-    
+
 #javaSVG {
-    fill:  #f24c10;
-    background-color:  #FFFFFF;
+    fill: #f24c10;
+    background-color: #FFFFFF;
 }
 
 .infoCard:hover #java {
-    fill:  #FFFFFF;
-    background-color:  #f24c10;
+    fill: #FFFFFF;
+    background-color: #f24c10;
 }
-    
+
 #macroMakerSVG {
-    fill:  #2B2B2B;
-    background-color:  #1664AF;
+    fill: #2B2B2B;
+    background-color: #1664AF;
 }
 
 .infoCard:hover #macroMaker {
-    fill:  #1664AF;
-    background-color:  #2B2B2B;
+    fill: #1664AF;
+    background-color: #2B2B2B;
 }
-    /* #endregion *//* #region Education SVG Hovers */
+
+/* #endregion */
+/* #region Education SVG Hovers */
 #loyNorrixHighSchoollSeniorrSVG {
-    fill:  #00264D;
-    background-color:  #99BCE4;
+    fill: #00264D;
+    background-color: #99BCE4;
 }
 
 .infoCard:hover #loyNorrixHighSchoollSeniorr {
-    fill:  #99BCE4;
-    background-color:  #00264D;
+    fill: #99BCE4;
+    background-color: #00264D;
 }
-    
+
 #advancedPlacementComputerScienceASVG {
-    fill:  #1E293B;
-    background-color:  #38BDF8;
+    fill: #1E293B;
+    background-color: #38BDF8;
 }
 
 .infoCard:hover #advancedPlacementComputerScienceA {
-    fill:  #38BDF8;
-    background-color:  #1E293B;
+    fill: #38BDF8;
+    background-color: #1E293B;
 }
-    
+
 #advancedPlacementComputerSciencePrinciplesSVG {
-    fill:  #312E81;
-    background-color:  #A5F3FC;
+    fill: #312E81;
+    background-color: #A5F3FC;
 }
 
 .infoCard:hover #advancedPlacementComputerSciencePrinciples {
-    fill:  #A5F3FC;
-    background-color:  #312E81;
+    fill: #A5F3FC;
+    background-color: #312E81;
 }
-    
+
 #kresaSCareerTechnicalEducationComputerProgrammingSVG {
-    fill:  #b9da01;
-    background-color:  #02BBB5;
+    fill: #b9da01;
+    background-color: #02BBB5;
 }
 
 .infoCard:hover #kresaSCareerTechnicalEducationComputerProgramming {
-    fill:  #02BBB5;
-    background-color:  #b9da01;
+    fill: #02BBB5;
+    background-color: #b9da01;
 }
-    
+
 #advancedPlacementPhysicsoneSVG {
-    fill:  #0F172A;
-    background-color:  #FACC15;
+    fill: #0F172A;
+    background-color: #FACC15;
 }
 
 .infoCard:hover #advancedPlacementPhysicsone {
-    fill:  #FACC15;
-    background-color:  #0F172A;
+    fill: #FACC15;
+    background-color: #0F172A;
 }
-    
+
 #advancedPlacementCalculusAbSVG {
-    fill:  #1D4ED8;
-    background-color:  #DBEAFE;
+    fill: #1D4ED8;
+    background-color: #DBEAFE;
 }
 
 .infoCard:hover #advancedPlacementCalculusAb {
-    fill:  #DBEAFE;
-    background-color:  #1D4ED8;
+    fill: #DBEAFE;
+    background-color: #1D4ED8;
 }
-    
+
 #advancedPlacementPrecalculusSVG {
-    fill:  #4C1D95;
-    background-color:  #ded8fc;
+    fill: #4C1D95;
+    background-color: #ded8fc;
 }
 
 .infoCard:hover #advancedPlacementPrecalculus {
-    fill:  #ded8fc;
-    background-color:  #4C1D95;
+    fill: #ded8fc;
+    background-color: #4C1D95;
 }
-    
+
 #advancedPlacementUnitedStatesGovernmentAndPoliticsSVG {
-    fill:  #1E3A8A;
-    background-color:  #FCA5A5;
+    fill: #1E3A8A;
+    background-color: #FCA5A5;
 }
 
 .infoCard:hover #advancedPlacementUnitedStatesGovernmentAndPolitics {
-    fill:  #FCA5A5;
-    background-color:  #1E3A8A;
+    fill: #FCA5A5;
+    background-color: #1E3A8A;
 }
-    
+
 #advancedPlacementUnitedStatesHistorySVG {
-    fill:  #7C2D12;
-    background-color:  #FEF3C7;
+    fill: #7C2D12;
+    background-color: #FEF3C7;
 }
 
 .infoCard:hover #advancedPlacementUnitedStatesHistory {
-    fill:  #FEF3C7;
-    background-color:  #7C2D12;
+    fill: #FEF3C7;
+    background-color: #7C2D12;
 }
-    
+
 #advancedPlacementEnglishLanguageAndCompositionSVG {
-    fill:  #111827;
-    background-color:  #FDE68A;
+    fill: #111827;
+    background-color: #FDE68A;
 }
 
 .infoCard:hover #advancedPlacementEnglishLanguageAndComposition {
-    fill:  #FDE68A;
-    background-color:  #111827;
+    fill: #FDE68A;
+    background-color: #111827;
 }
-    /* #endregion *//* #region Accomplishments SVG Hovers */
+
+/* #endregion */
+/* #region Accomplishments SVG Hovers */
 #stateChampionDuoCommentarySVG {
-    fill:  #FDE68A;
-    background-color:  #50C878;
+    fill: #FDE68A;
+    background-color: #50C878;
 }
 
 .infoCard:hover #stateChampionDuoCommentary {
-    fill:  #50C878;
-    background-color:  #FDE68A;
+    fill: #50C878;
+    background-color: #FDE68A;
 }
-    
+
 #threeRdDuoInterpretationnineslashonezeroSVG {
-    fill:  #FED7AA;
-    background-color:  #F67280;
+    fill: #FED7AA;
+    background-color: #F67280;
 }
 
 .infoCard:hover #threeRdDuoInterpretationnineslashonezero {
-    fill:  #F67280;
-    background-color:  #FED7AA;
+    fill: #F67280;
+    background-color: #FED7AA;
 }
-    
+
 #fourThDuoCommentarySVG {
-    fill:  #67E8F9;
-    background-color:  #2554C7;
+    fill: #67E8F9;
+    background-color: #2554C7;
 }
 
 .infoCard:hover #fourThDuoCommentary {
-    fill:  #2554C7;
-    background-color:  #67E8F9;
+    fill: #2554C7;
+    background-color: #67E8F9;
 }
-    
+
 #twofiveplusProductionsSVG {
-    fill:  #4C0519;
-    background-color:  #967BB6;
+    fill: #4C0519;
+    background-color: #967BB6;
 }
 
 .infoCard:hover #twofiveplusProductions {
-    fill:  #967BB6;
-    background-color:  #4C0519;
+    fill: #967BB6;
+    background-color: #4C0519;
 }
-    
+
 #foundedDebateNorrixSTeamSVG {
-    fill:  #14532D;
-    background-color:  #E8A317;
+    fill: #14532D;
+    background-color: #E8A317;
 }
 
 .infoCard:hover #foundedDebateNorrixSTeam {
-    fill:  #E8A317;
-    background-color:  #14532D;
+    fill: #E8A317;
+    background-color: #14532D;
 }
-    /* #endregion */
+
+/* #endregion */
 
 /* #region Footer */
 
